@@ -17,16 +17,73 @@
 </head>
 
 <body>
-    <select id="genre">
-        <option value="all">Tous les genres</option>
-        <option value="Roman">Roman</option>
-        <option value="Conte">Conte</option>
-        <option value="Aventure">Aventure</option>
-        <option value="Fantastique">Fantastique</option>
-    </select>
+    <header>
+        <ul class="nav nav-underline justify-content-evenly">
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="./index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./livres.html">Liste des livres</a>
+            </li>
+        </ul>
+    </header>
+    <p class="font-tabular-nums mb-0 ps-5 pt-4">Nombre de commandes : 20k</p>
+    <p class="font-tabular-nums mb-0 ps-5">Total des ventes : 35k</p>
+    <main class="p-5 pt-4">
+        <div class="row">
+            <div class="col-sm-6 mb-3 mb-sm-0">
+                <div class="card">
+                    <div class="card-header">
+                        Ventes par mois
+                    </div>
+                    <div class="card-body">
+                        <div class="input-group mb-3">
+                            <select class="form-control" id="mois">
+                                <option value="all">Tous les mois</option>
+                                <option value="Janvier">Janvier</option>
+                                <option value="Février">Février</option>
+                                <option value="Mars">Mars</option>
+                                <option value="Avril">Avril</option>
+                                <option value="Mai">Mai</option>
+                                <option value="Juin">Juin</option>
+                                <option value="Juillet">Juillet</option>
+                                <option value="Août">Août</option>
+                                <option value="Septembre">Septembre</option>
+                                <option value="Octobre">Octobre</option>
+                                <option value="Novembre">Novembre</option>
+                                <option value="Décembre">Décembre</option>
+                            </select>
+                        </div>
 
-    <button id="plus300">Plus de 300 pages</button>
-    <div id="liste" class="row"></div>
+                        <canvas id="graphique-mois"></canvas>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-sm-6 mb-3 mb-sm-0">
+                <div class="card">
+                    <div class="card-header">
+                        Ventes par catégories
+                    </div>
+                    <div class="card-body">
+                        <div class="input-group mb-3">
+                            <select class="form-control" id="genre">
+                                <option value="all">Tous les genres</option>
+                                <option value="Roman">Roman</option>
+                                <option value="Conte">Conte</option>
+                                <option value="Aventure">Aventure</option>
+                                <option value="Fantastique">Fantastique</option>
+                            </select>
+                        </div>
+
+                        <canvas id="graphique-categorie"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
     <script src="./script.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
