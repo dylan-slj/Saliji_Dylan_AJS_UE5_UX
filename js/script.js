@@ -1,7 +1,8 @@
 const filtre = document.querySelector("#genre");
 const plus300 = document.querySelector("#plus300");
 
-fetch("livres.json")
+
+fetch("./json/livres.json")
     .then(function (reponse) {
         return reponse.json();
     })
@@ -29,6 +30,35 @@ fetch("livres.json")
         })
 
     })
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 function afficherLivre(livre) {
     const carte = document.createElement("div");
